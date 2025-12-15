@@ -1,0 +1,293 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Logo */
+#logo{
+  margin-left: 40%;
+  margin-top: 20px;
+}
+
+/* Navigation */
+#nav{
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;                /* FIXES GAP CLEANLY */
+    margin-top: 20px;
+    background-color: #dda15e;
+  
+}
+
+.nav button{
+    height: 50px;
+    width: 120px;
+    font-size: 19px;
+    background-color: #dda15e;
+    border: none;
+    a{
+        color: black;
+        text-decoration: none;
+    }
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.nav:hover button{
+    background-color: black;
+    color: white;
+    a{
+        color: white;
+    }
+}
+#About {
+    button{
+        background-color: black;
+        color: white;
+    }
+    a{
+        color: white;
+    }
+}
+
+/* Reservation Section */
+#nav2{
+    color: #dda15e;
+    background-color: black;
+    padding: 20px 0;
+    text-align: center;
+}
+
+#nav2-1{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.nav2 input{
+    width: 150px;
+    height: 30px;
+    border-radius: 20px;
+    outline: none;
+    text-align: center;
+    font-size: 17px;
+}
+
+.nav2 button{
+    width: 150px;
+    height: 35px;
+    border-radius: 20px;
+    background-color: #dda15e;
+    color: black;
+}
+/* About */
+#about{
+    padding: 100px;
+  
+    margin-top: 50px;
+    display: flex;
+    gap: 20px;
+    img{
+        border-radius: 10px;
+    }
+
+}
+.about1{
+    font-size: 50px;
+    font-family: 'Pacifico', cursive;
+    color: #dda15e;
+    
+}
+.about2{
+    font-size: 20px;
+    background-color: #dda15e;
+    margin-left: 20px;
+    padding: 10px;
+    border-radius: 100%;
+}
+#about2{
+    display: flex;
+}
+.about2:hover{
+    background-color: black;
+    color:#dda15e;
+}
+#about2-1{
+    margin-left: 0px;
+}
+.about3{
+    margin-top: 20px;
+    font-size: 20px;
+
+}
+#about3{
+    margin-top: 50px;
+    margin-left: 50px;
+    width: 150px;
+    height: 40px;
+    border-radius: 20px;
+    background-color: #dda15e;
+    border-color: #dda15e;
+    font-size: 16px;
+}
+#about3:hover{
+    background-color: black;
+    color: #dda15e;
+}
+/* Meet our Chef */
+.chef-all{
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Pacifico', cursive;
+    color: #dda15e;
+    margin-top: 30px;
+}
+.total-chef{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+.chef{
+    justify-items: center;
+    background-color: #dda15e;
+    padding: 10px;
+    opacity: 0.8;
+    margin-top: 200px;
+}
+.chef1{
+
+height: 74px;
+justify-items: center; 
+align-content: center;
+background-color: black;
+border-radius: 10px;
+}
+.chef2{
+    display: flex;
+    gap: 10px;
+}
+.chef2-1{
+    background-color: #dda15e;
+    padding: 10px;
+    border-radius: 100%;
+}
+.chef2-1:hover{
+    background-color: white;
+    color: #dda15e;
+}
+#chef1{
+    width:270px;
+    height:300px;
+    border-radius: 8px;
+    background-size: cover; 
+    background-image: url("img/img/team-1.jpg");
+}
+#chef2{
+    width:270px;
+    height:300px;
+    border-radius: 8px;
+    background-size: cover; 
+    background-image: url("img/img/team-2.jpg");
+}
+#chef3{
+    width:270px;
+    height:300px;
+    border-radius: 8px;
+    background-size: cover; 
+    background-image: url("img/img/team-3.jpg");
+}
+#chef4{
+    width:270px;
+    height:300px;
+    border-radius: 8px;
+    background-size: cover; 
+    background-image: url("img/img/team-4.jpg");
+}
+/* last */
+#last{
+    height: 200px;
+    background-color: #dda15e;
+    justify-items: center;
+}
+
+.last{
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Pacifico', cursive;
+    color:black;
+    margin-top: 30px;
+}
+.last1{
+    width: 314px;
+    height: 40px;
+    background-color:whitesmoke;
+    border-radius: 20px;
+    
+    border-color: black;
+    
+    
+    input{
+        height: 40px;
+        width: 160px;
+        border-radius: 20px;
+        border: none;
+        background-color:whitesmoke;
+        outline: none;
+        
+       
+    }
+    button{
+        height: 40px;
+        width: 150px;
+        border-radius: 20px;
+        background-color: black;
+        color: #dda15e;
+    }
+
+}
+.last2:hover{
+    background-color: white;
+    color: #dda15e;
+    border-color: #dda15e;
+}
+#last1{
+    background-color: black;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    margin-top: 70px;
+}
+#last2{
+    border-right:  dotted;
+    border-color: #dda15e;
+    align-content: center;
+    padding: 30px;
+    padding-right: 200px;
+    margin-right: 300px;
+    color: #dda15e;
+    span{
+        color: white;
+    }
+}
+#last3{
+     display: flex;
+   
+}
+.las{
+    background-color: #dda15e;
+    margin-left: 20px;
+    border-radius: 100%;
+    padding: 10px;
+    margin-top:30px;
+    margin-bottom: 30px;
+}
+.las:hover{
+    background-color: white;
+    color: #dda15e;
+}

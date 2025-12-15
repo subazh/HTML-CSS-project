@@ -1,0 +1,261 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Logo */
+#logo{
+  margin-left: 40%;
+  margin-top: 20px;
+}
+
+/* Navigation */
+#nav{
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;                /* FIXES GAP CLEANLY */
+    margin-top: 20px;
+    background-color: #dda15e;
+  
+
+  
+}
+
+.nav button{
+    height: 50px;
+    width: 120px;
+    font-size: 19px;
+    background-color: #dda15e;
+    border: none;
+    a{
+        color: black;
+        text-decoration: none;
+    }
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.nav:hover button{
+    background-color: black;
+    color: white;
+    a{
+        color: white;
+    }
+}
+#cont {
+    button{
+        background-color: black;
+        color: white;
+    }
+    a{
+        color: white;
+    }
+}
+
+/* Reservation Section */
+#nav2{
+    color: #dda15e;
+    background-color: black;
+    padding: 20px 0;
+    text-align: center;
+}
+
+#nav2-1{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.nav2 input{
+    width: 150px;
+    height: 30px;
+    border-radius: 20px;
+    outline: none;
+    text-align: center;
+    font-size: 17px;
+}
+
+.nav2 button{
+    width: 150px;
+    height: 35px;
+    border-radius: 20px;
+    background-color: #dda15e;
+    color: black;
+}
+/* contact  */
+#contact{
+    width: 1000px;
+    display: flex;
+    justify-content: center;
+   
+    height: 150px;
+    border-radius: 10px;
+    background: linear-gradient(to right, #dda15e 50%, rgb(5, 5, 5) 50%);
+}
+.con{
+    justify-items: center;
+}
+.con1{
+    color: white;
+    width: 500px;
+    height: 150px;
+    padding: 20px;
+    padding-left: 150px;
+}
+#map{
+    margin-left: 100px;
+    margin-top: 20px;
+    display: flex;
+}
+.int{
+    input{
+        width: 300px;
+        height: 30px;
+        border-radius: 20px;
+        border-color: #dda15e;
+        text-align: center;
+        margin-left: 20px
+    }
+}
+.int1{
+    input{
+        width: 620px;
+        height: 30px;
+        margin-left:20px;
+        border-radius:20px;
+        border-color: #dda15e;
+        text-align: center;
+
+    }
+    textarea{
+        width: 620px;
+        height: 200px;
+        margin-left:20px;
+        border-radius:20px;
+        margin-top: 10px;
+        border-color: #dda15e;
+        }
+        button{
+            margin-left: 20px;
+            margin-top: 10px;
+            width: 200px;
+            height: 30px;
+            border-radius: 20px;
+            border-color: #dda15e;
+            background-color: #dda15e;
+
+        }
+}
+#int{
+     
+            margin-left: 20px;
+            margin-top: 10px;
+            width: 200px;
+            height: 40px;
+            border-radius: 20px;
+            border-color: #dda15e;
+            background-color: #dda15e;
+
+        
+}
+#int:hover{
+    background-color: black;
+    color: white;
+}
+#int1{
+    justify-items: center;
+    width: 1000px;
+    margin-left: 200px;
+    padding: 50px;
+}
+#last{
+    height: 200px;
+    background-color: #dda15e;
+    justify-items: center;
+}
+
+.last{
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Pacifico', cursive;
+    color:black;
+    margin-top: 30px;
+}
+.last1{
+    width: 314px;
+    height: 40px;
+    background-color:whitesmoke;
+    border-radius: 20px;
+    
+    border-color: black;
+    
+    
+    input{
+        height: 40px;
+        width: 160px;
+        border-radius: 20px;
+        border: none;
+        background-color:whitesmoke;
+        outline: none;
+        
+       
+    }
+    button{
+        height: 40px;
+        width: 150px;
+        border-radius: 20px;
+        background-color: black;
+        color: #dda15e;
+    }
+
+}
+.last2:hover{
+    background-color: white;
+    color: #dda15e;
+    border-color: #dda15e;
+}
+#last1{
+    background-color: black;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+}
+#last2{
+    border-right:  dotted;
+    border-color: #dda15e;
+    align-content: center;
+    padding: 30px;
+    padding-right: 200px;
+    margin-right: 300px;
+    color: #dda15e;
+    span{
+        color: white;
+    }
+}
+#last3{
+     display: flex;
+   
+}
+.las{
+    background-color: #dda15e;
+    margin-left: 20px;
+    border-radius: 100%;
+    padding: 10px;
+    margin-top:30px;
+    margin-bottom: 30px;
+}
+.las:hover{
+    background-color: white;
+    color: #dda15e;
+}
+.cont{
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Pacifico', cursive;
+    color: #dda15e;
+    margin-top: 30px;
+}

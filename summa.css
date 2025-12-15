@@ -1,0 +1,101 @@
+/* ---------- Last section (Get latest Food Info) ---------- */
+
+#last{
+    background-color: #dda15e;      /* orange background */
+    padding: 60px 0 80px;
+    text-align: center;
+}
+
+.last{
+    font-family: "Pacifico", cursive;   /* Google font */
+    font-size: 48px;
+    font-weight: 400;
+    color: #000;
+    margin-bottom: 30px;
+}
+
+/* Input + button box */
+.last1{
+    display: flex;
+    flex-direction: column;   /* input mela, button keela */
+    align-items: center;
+    gap: 15px;
+}
+
+/* Email input */
+#last .last1 input{
+    width: 420px;
+    max-width: 90%;
+    padding: 18px 25px;
+    border-radius: 40px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+/* Submit button */
+.last2{
+    padding: 10px 80px;
+    border-radius: 40px;
+    border: none;
+    background-color: #000;
+    color: #dda15e;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.last2:hover{
+    background-color: #222;
+}
+
+/* ---------- Bottom copyright area ---------- */
+
+#last1{
+    background-color: #000;
+    color: #fff;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+#last2{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#last2 p{
+    margin: 0;
+    font-size: 14px;
+}
+
+#last2 span{
+    color: #dda15e;
+    margin: 0 3px;
+}
+
+/* Social icons */
+#last3{
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.las{
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1px solid #dda15e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.las:hover{
+    background-color: #dda15e;
+    color: #000;
+}
